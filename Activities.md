@@ -1,5 +1,5 @@
 # Places to visit
- - http://www.wrnmmc.capmed.mil/ResearchEducation/3DMAC/SitePages/home.aspx
+ - Walter Reed scientific 3d printing http://www.wrnmmc.capmed.mil/ResearchEducation/3DMAC/SitePages/home.aspx
 
 # Experiments / Projects
 
